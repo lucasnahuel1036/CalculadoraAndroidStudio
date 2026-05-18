@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorFondo">#F2F2F2</color>
+    <color name="colorBotonNumero">#DCDCDC</color>
+    <color name="colorBotonNumeroTexto">#212121</color>
+    <color name="colorBotonOperador">#FF8C00</color>
+    <color name="colorBotonOperadorTexto">#FFFFFF</color>
+    <color name="colorBotonAccion">#BDBDBD</color>
+    <color name="colorBotonAccionTexto">#212121</color>
+    <color name="colorTitulo">#212121</color>
+</resources>

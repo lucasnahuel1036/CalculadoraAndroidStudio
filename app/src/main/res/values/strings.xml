@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Calculadora</string>
+    <string name="titulo">Calculadora</string>
+    <string name="hint_numero">0</string>
+    <string name="btn_borrar">⌫</string>
+    <string name="btn_borrar_entrada">CE</string>
+    <string name="btn_limpiar">C</string>
+    <string name="btn_signo">±</string>
+    <string name="btn_modulo">%</string>
+    <string name="btn_7">7</string>
+    <string name="btn_8">8</string>
+    <string name="btn_9">9</string>
+    <string name="btn_sumar">+</string>
+    <string name="btn_4">4</string>
+    <string name="btn_5">5</string>
+    <string name="btn_6">6</string>
+    <string name="btn_restar">-</string>
+    <string name="btn_1">1</string>
+    <string name="btn_2">2</string>
+    <string name="btn_3">3</string>
+    <string name="btn_multiplicar">×</string>
+    <string name="btn_0">0</string>
+    <string name="btn_decimal">.</string>
+    <string name="btn_igual">=</string>
+    <string name="btn_dividir">÷</string>
+    <string name="error_segundo_numero">Ingrese el segundo número</string>
+    <string name="error_sin_operador">Seleccione una operación</string>
+    <string name="error_division_cero">Error: no se puede dividir por cero</string>
+    <string name="error_modulo_cero">Error: no se puede calcular módulo por cero</string>
+    <string name="error_numero_invalido">Número inválido</string>
+    <string name="error_tipeo">Error de tipeo: verifique los números ingresados</string>
+    <string name="error_primer_numero">Ingrese el primer número</string>
+</resources>

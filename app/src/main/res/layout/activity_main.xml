@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="30dp"
+    android:background="@color/colorFondo"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/titulo"
+        android:textStyle="bold"
+        android:layout_gravity="start"
+        android:layout_margin="20dp"
+        android:textColor="@color/colorTitulo"
+        android:textSize="30sp" />
+
+    <EditText
+        android:id="@+id/campoNumero"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:autofillHints=""
+        android:background="@android:color/transparent"
+        android:hint="@string/hint_numero"
+        android:inputType="numberDecimal|numberSigned"
+        android:textAlignment="textEnd"
+        android:textColor="@color/colorTitulo"
+        android:textSize="64sp" />
+
+    <!-- Fila: Borrar, BorrarEntrada, Limpiar, Signo, Modulo -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/botonBorrar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonAccion"
+            android:text="@string/btn_borrar"
+            android:textColor="@color/colorBotonAccionTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/botonBorrarEntrada"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonAccion"
+            android:text="@string/btn_borrar_entrada"
+            android:textColor="@color/colorBotonAccionTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/botonLimpiar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonAccion"
+            android:text="@string/btn_limpiar"
+            android:textColor="@color/colorBotonAccionTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/botonSigno"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonAccion"
+            android:text="@string/btn_signo"
+            android:textColor="@color/colorBotonAccionTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/botonModulo"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonOperador"
+            android:text="@string/btn_modulo"
+            android:textColor="@color/colorBotonOperadorTexto"
+            android:textSize="24sp" />
+
+    </LinearLayout>
+
+    <!-- Fila: 7, 8, 9, + -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/boton7"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonNumero"
+            android:text="@string/btn_7"
+            android:textColor="@color/colorBotonNumeroTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/boton8"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonNumero"
+            android:text="@string/btn_8"
+            android:textColor="@color/colorBotonNumeroTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/boton9"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonNumero"
+            android:text="@string/btn_9"
+            android:textColor="@color/colorBotonNumeroTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/botonSumar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonOperador"
+            android:text="@string/btn_sumar"
+            android:textColor="@color/colorBotonOperadorTexto"
+            android:textSize="24sp" />
+
+    </LinearLayout>
+
+    <!-- Fila: 4, 5, 6, - -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/boton4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonNumero"
+            android:text="@string/btn_4"
+            android:textColor="@color/colorBotonNumeroTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/boton5"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonNumero"
+            android:text="@string/btn_5"
+            android:textColor="@color/colorBotonNumeroTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/boton6"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonNumero"
+            android:text="@string/btn_6"
+            android:textColor="@color/colorBotonNumeroTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/botonRestar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonOperador"
+            android:text="@string/btn_restar"
+            android:textColor="@color/colorBotonOperadorTexto"
+            android:textSize="24sp" />
+
+    </LinearLayout>
+
+    <!-- Fila: 1, 2, 3, * -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/boton1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonNumero"
+            android:text="@string/btn_1"
+            android:textColor="@color/colorBotonNumeroTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/boton2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonNumero"
+            android:text="@string/btn_2"
+            android:textColor="@color/colorBotonNumeroTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/boton3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonNumero"
+            android:text="@string/btn_3"
+            android:textColor="@color/colorBotonNumeroTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/botonMultiplicar"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonOperador"
+            android:text="@string/btn_multiplicar"
+            android:textColor="@color/colorBotonOperadorTexto"
+            android:textSize="24sp" />
+
+    </LinearLayout>
+
+    <!-- Fila: 0, ., =, / -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/boton0"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonNumero"
+            android:text="@string/btn_0"
+            android:textColor="@color/colorBotonNumeroTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/botonDecimal"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonNumero"
+            android:text="@string/btn_decimal"
+            android:textColor="@color/colorBotonNumeroTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/botonIgual"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonOperador"
+            android:text="@string/btn_igual"
+            android:textColor="@color/colorBotonOperadorTexto"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/botonDividir"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="@color/colorBotonOperador"
+            android:text="@string/btn_dividir"
+            android:textColor="@color/colorBotonOperadorTexto"
+            android:textSize="24sp" />
+
+    </LinearLayout>
+
+</LinearLayout>
